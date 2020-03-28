@@ -2,9 +2,9 @@ Welcome to the sistema Administrativo Contable wiki!
 
 # Instalaciones:
 
-´install node´
-´curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -´
-´sudo apt-get install -y nodejs´
+´ install node ´
+´ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash - ´
+´ sudo apt-get install -y nodejs ´
   
 luego...
 
