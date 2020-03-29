@@ -1,9 +1,7 @@
-# **PREGUNTAS QUE SURGIERON: **
+# ** PREGUNTAS QUE SURGIERON: **
 
 * ¿ QUÉ ES MÁS CONVENIENTE SQL(MYSQL) O NOSQL(MONGO)?:
 
-
-***
 | NoSQL| SQL |
 |-----:|----:|
 |No relacionales| Relacional|
@@ -12,3 +10,5 @@
 |Sencillez|                 |
 |Más veloces|               |
 |Esquema libre|             |
+
+***
