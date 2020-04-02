@@ -16,5 +16,4 @@ Elección Mongodb y en suspenso post-integración sql
 * ¿Backup?
 * ¿Migración?
 * ¿Integración api afip u otras?
-* ¿cvs?
-* ¿
+* ¿cvs vs git?
