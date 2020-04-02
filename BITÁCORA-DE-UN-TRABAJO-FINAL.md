@@ -1,4 +1,4 @@
-# ** PREGUNTAS QUE SURGIERON: **
+# **PREGUNTAS QUE SURGIERON:**
 
 * ¿ QUÉ ES MÁS CONVENIENTE SQL(MYSQL) O NOSQL(MONGO)?:
 
@@ -11,4 +11,10 @@
 |Más veloces|               |
 |Esquema libre|             |
 
+Elección Mongodb y en suspenso post-integración sql
 ***
+* ¿Backup?
+* ¿Migración?
+* ¿Integración api afip u otras?
+* ¿cvs?
+* ¿
