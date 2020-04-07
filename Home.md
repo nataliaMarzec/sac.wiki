@@ -1,5 +1,6 @@
 Welcome to the sistema Administrativo Contable wiki!
-
+___
+___
 # Instalaciones:
   ~~~
   install node
@@ -17,4 +18,16 @@ luego...
  echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
  sudo apt-get update && sudo apt-get install yarn
 ~~~
+___
+# Recursos:
+
+(JiraSoftware!)[https://software-a-medida.atlassian.net]
+(Trello!)[https://trello.com/b/wgBQkeNf/sac-sistema-administrativo-contable)
+
+
+
+
+
+
+
 © 2020 Nat, Inc.
