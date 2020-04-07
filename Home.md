@@ -21,9 +21,9 @@ luego...
 ___
 ## Recursos:
 
-[JiraSoftware!][https://software-a-medida.atlassian.net]
+[JiraSoftware!](https://software-a-medida.atlassian.net)
 
-[Trello!][https://trello.com/b/wgBQkeNf/sac-sistema-administrativo-contable)
+[Trello!](https://trello.com/b/wgBQkeNf/sac-sistema-administrativo-contable)
 
 
 
