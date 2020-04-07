@@ -1,7 +1,7 @@
 Welcome to the sistema Administrativo Contable wiki!
 ___
 ___
-# Instalaciones:
+## Instalaciones:
   ~~~
   install node
   curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
@@ -19,11 +19,11 @@ luego...
  sudo apt-get update && sudo apt-get install yarn
 ~~~
 ___
-# Recursos:
+## Recursos:
 
-(JiraSoftware!)[https://software-a-medida.atlassian.net]
+[JiraSoftware!][https://software-a-medida.atlassian.net]
 
-(Trello!)[https://trello.com/b/wgBQkeNf/sac-sistema-administrativo-contable)
+[Trello!][https://trello.com/b/wgBQkeNf/sac-sistema-administrativo-contable)
 
 
 
