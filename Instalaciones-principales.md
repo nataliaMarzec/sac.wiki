@@ -1,14 +1,12 @@
-Welcome to the sistema Administrativo Contable wiki!
-___
-___
-## Instalaciones:
+## Instalaciones principales:
+***
+
   ~~~
   install node
   curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
   sudo apt-get install -y nodejs 
-
   npm init 
-  npm install mysql
+
 
   ~~~
 luego...
@@ -18,6 +16,23 @@ luego...
  echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
  sudo apt-get update && sudo apt-get install yarn
 ~~~
+luego..
+~~~
+npm init
+npm install uuid --save
+~~~
+testeando con..
+~~~
+npm install jest --save-dev
+npm test
+~~~
+y para convertir nuestro servidor en un servidor Rest
+~~~
+npm install express body-parser --save
+~~~
+ 
+
+___
 ___
 ## Recursos:
 
